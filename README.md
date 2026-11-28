@@ -12,7 +12,7 @@
 
 ## Состав каталога
 
-Всего 47 пакетов. Таблицы сгруппированы по решаемой задаче; каждая группа содержит собственную шапку, чтобы разметка не ломалась при просмотре на GitHub.
+Всего 48 пакетов. Таблицы сгруппированы по решаемой задаче; каждая группа содержит собственную шапку, чтобы разметка не ломалась при просмотре на GitHub.
 
 ### Шлюзы и базовые сервисы
 
@@ -50,7 +50,7 @@
 
 | Модуль | Источник | Назначение | Релиз |
 |---|---|---|---|
-| Solar Planner | https://github.com/mambursoft/majordomo-solarPlanner | Планировщик генерации, прогноз нагрузки, расчёт TargetSocAt07 и расписание Deye Time of Use | — |
+| Solar Planner | https://github.com/mambursoft/majordomo-solarPlanner | Планировщик генерации, прогноз нагрузки, расчёт TargetSocAt07 и расписание Deye Time of Use | `v1.2.1` |
 | Smart MAIC v2 | https://github.com/mambursoft/majordomo-smart_maic-v2 | Локальный учёт энергии WiFi-счётчика Smart MAIC | `v1.0.0` |
 | Meter Upload v2 | https://github.com/mambursoft/majordomo-meter-upload-v2 | Отправка показаний: ТЭСК/ТОСК/Saures/«Мой газ», Киевэнерго/Киевгаз/Укргаз/Львовгаз, физ- и юрлица, офлайн-очередь | `v2.3.0` |
 | Check Weather v2 | https://github.com/mambursoft/majordomo-check_weather-v2 | Советы по дождю, прогулкам и поездкам на велосипеде | `v1.0.0` |
@@ -91,10 +91,11 @@
 
 | Модуль | Источник | Назначение | Релиз |
 |---|---|---|---|
-| Icons | https://github.com/mambursoft/majordomo-icons | Локальные иконки без CDN, совместимость с `glyphicon`, синхронизация с ядром | — |
+| Icons | https://github.com/mambursoft/majordomo-icons | Локальные иконки без CDN, совместимость с `glyphicon`, синхронизация с ядром | `v1.1.0` |
 | Wall Panel | https://github.com/mambursoft/majordomo-wallpanel-v2 | Адаптивная панель на сетке 12 колонок, 72 темы, OLED Black, kiosk-режим и миграция сцен | `v1.0.0` |
 | qBittorrent Status v2 | https://github.com/mambursoft/majordomo-qbittorrent_status-v2 | Состояние WebUI клиента qBittorrent | `v1.0.0` |
-| ESP32 ↔ Drazice SMART | https://github.com/mambursoft/majordomo-ESP32-Drazice | Мониторинг и безопасное управление бойлером через Wi-Fi → ESP32 → BLE | `v1.17.1` |
+| ESP32 ↔ Drazice SMART | https://github.com/mambursoft/majordomo-ESP32-Drazice | Мониторинг и безопасное управление бойлером через Wi-Fi → ESP32 → BLE | `v1.17.2` |
+| OnCharger EVSE | https://github.com/mambursoft/majordomo_oncharger | Локальное управление зарядной станцией по OCPP 1.6-J, лимит кВт·ч и SoC | `v1.0.2` |
 
 ## Направления интеграций
 
@@ -114,6 +115,9 @@
 | Google Location v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-google-location-v2/releases/tag/v2.0.0 |
 | CGM / Nightscout v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-cgm-v2/releases/tag/v1.0.0 |
 | ESP32 ↔ Drazice SMART | `v1.17.2` | https://github.com/mambursoft/majordomo-ESP32-Drazice/releases/tag/v1.17.2 |
+| OnCharger EVSE | `v1.0.2` | https://github.com/mambursoft/majordomo_oncharger/releases/tag/v1.0.2 |
+| Icons | `v1.1.0` | https://github.com/mambursoft/majordomo-icons/releases/tag/v1.1.0 |
+| Solar Planner | `v1.2.1` | https://github.com/mambursoft/majordomo-solarPlanner/releases/tag/v1.2.1 |
 | TabCalorie | `v1.4.2` | https://github.com/mambursoft/majordomo_TabCalorie/releases/tag/v1.4.2 |
 | Xiaomi Miot Auto v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-xiaomi_miot_auto-v2/releases/tag/v1.0.0 |
 | MegaD Bridge v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-megad_bridge-v2/releases/tag/v1.0.0 |
