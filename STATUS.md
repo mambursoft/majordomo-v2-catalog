@@ -29,7 +29,7 @@
 
 ## Маркет Connect
 
-Все публичные модули добавлены в каталог Connect. Первоначальная партия из 9 дополнений отправлена на модерацию: Icons, Google Location v2, Solar Planner, TabCalorie, MQTT v2, Tuya v2, Xiaomi miIO v2, Meter Upload v2, Presence v2. Репозиторий каталога является документацией и не является отдельным модулем.
+Все публичные модули добавлены в каталог Connect. Первоначальная партия из 9 дополнений отправлена на модерацию: Icons, Google Location v2, Solar Planner, TabCalorie, MQTT v2, Tuya v2, Xiaomi miIO v2, Meter Upload v2, Presence v2. Опубликованы также карточки OnCharger EVSE (ID 363) и Wall Panel (ID 364). Репозиторий каталога является документацией и не является отдельным модулем.
 
 ## Анализ публикаций Connect
 
