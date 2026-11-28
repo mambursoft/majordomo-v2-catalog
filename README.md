@@ -113,7 +113,7 @@
 | Xiaomi miIO v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-xiaomimiio-v2/releases/tag/v2.0.0 |
 | Google Location v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-google-location-v2/releases/tag/v2.0.0 |
 | CGM / Nightscout v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-cgm-v2/releases/tag/v1.0.0 |
-| ESP32 ↔ Drazice SMART | `v1.17.1` | https://github.com/mambursoft/majordomo-ESP32-Drazice/releases/tag/v1.17.1 |
+| ESP32 ↔ Drazice SMART | `v1.17.2` | https://github.com/mambursoft/majordomo-ESP32-Drazice/releases/tag/v1.17.2 |
 | TabCalorie | `v1.4.2` | https://github.com/mambursoft/majordomo_TabCalorie/releases/tag/v1.4.2 |
 | Xiaomi Miot Auto v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-xiaomi_miot_auto-v2/releases/tag/v1.0.0 |
 | MegaD Bridge v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-megad_bridge-v2/releases/tag/v1.0.0 |
