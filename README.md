@@ -12,7 +12,7 @@
 
 ## Состав каталога
 
-Всего 48 пакетов. Таблицы сгруппированы по решаемой задаче; каждая группа содержит собственную шапку, чтобы разметка не ломалась при просмотре на GitHub.
+Всего 49 пакетов. Таблицы сгруппированы по решаемой задаче; каждая группа содержит собственную шапку, чтобы разметка не ломалась при просмотре на GitHub.
 
 ### Шлюзы и базовые сервисы
 
@@ -96,6 +96,7 @@
 | qBittorrent Status v2 | https://github.com/mambursoft/majordomo-qbittorrent_status-v2 | Состояние WebUI клиента qBittorrent | `v1.0.0` |
 | ESP32 ↔ Drazice SMART | https://github.com/mambursoft/majordomo-ESP32-Drazice | Мониторинг и безопасное управление бойлером через Wi-Fi → ESP32 → BLE | `v1.17.2` |
 | OnCharger EVSE | https://github.com/mambursoft/majordomo_oncharger | Локальное управление зарядной станцией по OCPP 1.6-J, лимит кВт·ч и SoC | `v1.0.2` |
+| PiPup | https://github.com/mambursoft/majordomo-pipup-addon | Всплывающие окна, голос и уведомления на Android TV: сканирование сети и простое добавление устройств | `v1.2.0` |
 
 ## Направления интеграций
 
@@ -116,6 +117,7 @@
 | CGM / Nightscout v2 | `v1.1.0` | https://github.com/mambursoft/majordomo-cgm-v2/releases/tag/v1.1.0 |
 | ESP32 ↔ Drazice SMART | `v1.17.2` | https://github.com/mambursoft/majordomo-ESP32-Drazice/releases/tag/v1.17.2 |
 | OnCharger EVSE | `v1.0.2` | https://github.com/mambursoft/majordomo_oncharger/releases/tag/v1.0.2 |
+| PiPup | `v1.2.0` | https://github.com/mambursoft/majordomo-pipup-addon/releases/tag/v1.2.0 |
 | Icons | `v1.1.0` | https://github.com/mambursoft/majordomo-icons/releases/tag/v1.1.0 |
 | Solar Planner | `v1.2.1` | https://github.com/mambursoft/majordomo-solarPlanner/releases/tag/v1.2.1 |
 | TabCalorie | `v1.4.2` | https://github.com/mambursoft/majordomo_TabCalorie/releases/tag/v1.4.2 |
