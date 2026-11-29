@@ -92,7 +92,7 @@
 | Модуль | Источник | Назначение | Релиз |
 |---|---|---|---|
 | Icons | https://github.com/mambursoft/majordomo-icons | Локальные иконки без CDN, совместимость с `glyphicon`, синхронизация с ядром | `v1.1.0` |
-| Wall Panel | https://github.com/mambursoft/majordomo-wallpanel-v2 | Адаптивная панель на сетке 12 колонок, 72 темы, OLED Black, kiosk-режим и миграция сцен | `v1.0.0` |
+| Wall Panel | https://github.com/mambursoft/majordomo-wallpanel-v2 | Адаптивная панель на сетке 12 колонок, 72 темы, OLED Black, kiosk-режим и миграция сцен | `v1.0.2` |
 | qBittorrent Status v2 | https://github.com/mambursoft/majordomo-qbittorrent_status-v2 | Состояние WebUI клиента qBittorrent | `v1.0.0` |
 | ESP32 ↔ Drazice SMART | https://github.com/mambursoft/majordomo-ESP32-Drazice | Мониторинг и безопасное управление бойлером через Wi-Fi → ESP32 → BLE | `v1.17.2` |
 | OnCharger EVSE | https://github.com/mambursoft/majordomo_oncharger | Локальное управление зарядной станцией по OCPP 1.6-J, лимит кВт·ч и SoC | `v1.0.2` |
@@ -155,7 +155,7 @@
 | Nova Poshta v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-nova_poshta-v2/releases/tag/v1.0.0 |
 | Ukrposhta Tracking v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-ukrposhta_tracking-v2/releases/tag/v1.0.0 |
 | SaveEcoBot Air Quality v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-saveecobot_air-v2/releases/tag/v1.0.0 |
-| Wall Panel | `v1.0.0` | https://github.com/mambursoft/majordomo-wallpanel-v2/releases/tag/v1.0.0 |
+| Wall Panel | `v1.0.2` | https://github.com/mambursoft/majordomo-wallpanel-v2/releases/tag/v1.0.0 |
 | qBittorrent Status v2 | `v1.0.0` | https://github.com/mambursoft/majordomo-qbittorrent_status-v2/releases/tag/v1.0.0 |
 
 Архивы собираются через GitHub Actions при пуше тега `v*`; у части репозиториев архив публикуется как artifact workflow `build-package.yml`. Проверяйте состав архива перед установкой.
