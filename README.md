@@ -114,7 +114,7 @@
 | Tuya v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-tuya-v2/releases/tag/v2.0.0 |
 | Xiaomi miIO v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-xiaomimiio-v2/releases/tag/v2.0.0 |
 | Google Location v2 | `v2.0.0` | https://github.com/mambursoft/majordomo-google-location-v2/releases/tag/v2.0.0 |
-| CGM / Nightscout v2 | `v1.1.3` | https://github.com/mambursoft/majordomo-cgm-v2/releases/tag/v1.1.1 |
+| CGM / Nightscout v2 | `v1.1.3` | https://github.com/mambursoft/majordomo-cgm-v2/releases/tag/v1.1.3 |
 | ESP32 ↔ Drazice SMART | `v1.17.2` | https://github.com/mambursoft/majordomo-ESP32-Drazice/releases/tag/v1.17.2 |
 | OnCharger EVSE | `v1.0.2` | https://github.com/mambursoft/majordomo_oncharger/releases/tag/v1.0.2 |
 | PiPup | `v1.2.0` | https://github.com/mambursoft/majordomo-pipup-addon/releases/tag/v1.2.0 |
